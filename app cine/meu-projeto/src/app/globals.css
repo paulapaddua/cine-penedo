@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply bg-gradient-primary min-h-screen;
+  }
+
+  body {
+    @apply bg-gradient-primary min-h-screen text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-purple text-white border-none rounded-xl px-6 py-3 text-base font-semibold cursor-pointer transition-all duration-300 flex items-center gap-2 hover:bg-secondary-purple hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary-purple text-white border-none rounded-xl px-5 py-4 text-lg font-semibold cursor-pointer transition-all duration-300 flex items-center justify-center gap-3 min-h-[60px] hover:bg-light-purple hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-green {
+    @apply bg-accent-green hover:bg-[#059669];
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white text-base transition-all duration-300 placeholder:text-white/50 focus:outline-none focus:border-accent-green focus:bg-white/15;
+  }
+
+  .input-label {
+    @apply block mb-2 text-white/70 text-sm font-medium;
+  }
+
+  .screen-container {
+    @apply min-h-screen flex items-center justify-center relative px-5;
+  }
+
+  .back-button {
+    @apply absolute top-5 left-5 bg-white/10 border border-white/20 rounded-full w-12 h-12 flex items-center justify-center cursor-pointer transition-all duration-300 text-white text-xl z-10 hover:bg-white/20 hover:-translate-x-0.5 active:translate-x-0;
+  }
+}
